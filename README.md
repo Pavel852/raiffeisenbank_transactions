@@ -104,4 +104,5 @@ Viz `CHANGELOG.md` (verze PB 1.2 přidává `todayOnly`, per‑page `X‑Reques
 ---
 
 ## 9) Podpora
-Dotazy a úpravy směřujte přímo do skriptu či na autora v rámci interní komunikace.
+Dotazy a úpravy směřujte přímo do skriptu nebo v rámci interní komunikace.
+PB pavel.bartos.pb@gmail.com
